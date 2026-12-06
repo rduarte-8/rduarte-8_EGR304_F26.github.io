@@ -2,9 +2,9 @@
 
 ## Overview
 
-The PCB was designed in KiCad for the pressure pad subsystem. The board integrates the PIC18F57Q43 Curiosity Nano, pressure sensor circuitry, MCP6004 operational amplifier, 5 V voltage regulation, H-bridge motor control, debugging components, and subsystem connections.
+The PCB was designed in KiCad for the pressure-pad subsystem. The board integrates the PIC18F57Q43 Curiosity Nano, FSR01CE pressure-sensor circuitry, MCP6004 operational amplifier, 5 V voltage regulation, debugging components, and subsystem connections.
 
-The PCB uses both the front and back copper layers for routing. The bottom copper layer also contains an Earth ground plane. Power and ground traces were designed with increased trace widths to support the higher current requirements of the subsystem.
+The PCB uses both the front and back copper layers for routing. The bottom copper layer also contains an Earth ground plane. Power and ground traces were designed with increased trace widths to support the current requirements of the subsystem.
 
 ## Front PCB Layout
 
