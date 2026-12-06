@@ -28,7 +28,6 @@ The following Bill of Materials contains the components required for the final p
 | 10 kΩ, 1/4 W Resistor | 3 | $0.05 | $0.15 | Smraza Kit / Generic | 10 kΩ | N/A - On Hand | N/A | R2, R3, R5 |
 | 330 Ω, 1/4 W Resistor | 1 | $0.05 | $0.05 | Smraza Kit / Generic | 330 Ω | N/A - On Hand | N/A | R4 |
 | 0.1 µF Ceramic Capacitor | 6 | $0.05 | $0.30 | Smraza Kit / Generic | 0.1 µF | N/A - On Hand | N/A | C2, C3, C4, C5, C6, C7 |
-| 100 µF, 25 V Polarized Electrolytic Capacitor | 1 | $0.10 | $0.10 | Smraza Kit / Generic | 100 µF / 25 V | N/A - On Hand | N/A | C8/C9 |
 | Standard LED | 1 | $0.05 | $0.05 | Smraza Kit / Generic | LED | N/A - On Hand | N/A | D1 |
 | Momentary Tactile Pushbutton | 1 | $0.10 | $0.10 | Smraza Kit / Generic | Pushbutton | N/A - On Hand | N/A | SW1 |
 
