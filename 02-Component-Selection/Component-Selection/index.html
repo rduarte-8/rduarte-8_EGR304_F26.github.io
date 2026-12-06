@@ -625,6 +625,24 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#custom-pinout" class="md-nav__link">
+    <span class="md-ellipsis">
+      Custom Pinout
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mcc-configuration-pinout" class="md-nav__link">
+    <span class="md-ellipsis">
+      MCC Configuration / Pinout
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -961,6 +979,24 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#custom-pinout" class="md-nav__link">
+    <span class="md-ellipsis">
+      Custom Pinout
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mcc-configuration-pinout" class="md-nav__link">
+    <span class="md-ellipsis">
+      MCC Configuration / Pinout
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1119,7 +1155,7 @@
 <td>* Dissipates excess voltage as heat<br><em> Requires input above 5 V<br></em> More current capacity than required<br>* Lower efficiency than switching regulators</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="NOPB.png" data-desc-position="bottom"><img alt="" src="NOPB.png"></a><br><strong>Option 3</strong><br>LM2931T-5.0/NOPB<br>Texas Instruments<br>5 V Low-Dropout Linear Regulator<br>TO-220 Through-Hole<br><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM2931T-5-0-NOPB/28104">DigiKey Product Page</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="docs/02-Component-Selection/LM2931T-5.0/NOPB.png" data-desc-position="bottom"><img alt="" src="docs/02-Component-Selection/LM2931T-5.0/NOPB.png"></a><br><strong>Option 3</strong><br>LM2931T-5.0/NOPB<br>Texas Instruments<br>5 V Low-Dropout Linear Regulator<br>TO-220 Through-Hole<br><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM2931T-5-0-NOPB/28104">DigiKey Product Page</a></td>
 <td>* Regulated 5 V output<br><em> Low-dropout design<br></em> Through-hole package<br>* Can operate with lower input voltage</td>
 <td>* Lower maximum output current<br><em> Less current margin<br></em> Still dissipates heat<br>* Current capability must be considered</td>
 </tr>
@@ -1189,6 +1225,57 @@
 </table>
 <p><strong>Choice:</strong> Option 2: Tensility 16-00134</p>
 <p><strong>Rationale:</strong> The Tensility 16-00134 was selected because it provides the required 9 V DC output and sufficient current for the subsystem. Its 5.5 mm outer diameter and 2.1 mm inner diameter connector directly matches the selected PJ-202A DC barrel jack. The straight barrel plug provides a simple and secure connection to the system. Compared with the other options, the 16-00134 provides the required electrical performance, connector compatibility, availability, and reasonable cost without adding unnecessary power capacity.</p>
+<h2 id="custom-pinout">Custom Pinout</h2>
+<h2 id="mcc-configuration-pinout">MCC Configuration / Pinout</h2>
+<p>The PIC18F57Q43 Curiosity Nano was configured using MPLAB Code Configurator (MCC). The table below summarizes the microcontroller pins and peripherals used in the final subsystem configuration.</p>
+<table>
+<thead>
+<tr>
+<th><strong>PIC Pin</strong></th>
+<th><strong>MCC Module</strong></th>
+<th><strong>Function</strong></th>
+<th><strong>Direction</strong></th>
+<th><strong>Purpose</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF0</td>
+<td>UART3</td>
+<td>TX3</td>
+<td>Output</td>
+<td>UART communication output</td>
+</tr>
+<tr>
+<td>RC6</td>
+<td>UART1</td>
+<td>TX1</td>
+<td>Output</td>
+<td>UART communication output</td>
+</tr>
+<tr>
+<td>RB1</td>
+<td>ADCC</td>
+<td>ANx</td>
+<td>Input</td>
+<td>Reads the analog pressure-sensor signal</td>
+</tr>
+<tr>
+<td>RA1</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Input</td>
+<td>Reads the push-button input</td>
+</tr>
+<tr>
+<td>RA0</td>
+<td>Pins</td>
+<td>GPIO</td>
+<td>Output</td>
+<td>Controls the subsystem LED</td>
+</tr>
+</tbody>
+</table>
 
 
 
