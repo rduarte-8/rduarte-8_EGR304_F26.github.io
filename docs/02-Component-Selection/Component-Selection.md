@@ -97,8 +97,6 @@ The following table summarizes the major components selected for the final press
 
 ## Custom Pinout
 
-## MCC Configuration / Pinout
-
 The PIC18F57Q43 Curiosity Nano was configured using MPLAB Code Configurator (MCC). The table below summarizes the microcontroller pins and peripherals used in the final subsystem configuration.
 
 | **PIC Pin** | **MCC Module** | **Function** | **Direction** | **Purpose** |
