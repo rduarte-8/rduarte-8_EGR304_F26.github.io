@@ -572,6 +572,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pressure-sensor" class="md-nav__link">
     <span class="md-ellipsis">
       Pressure Sensor
@@ -899,6 +908,15 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#final-major-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Major Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pressure-sensor" class="md-nav__link">
     <span class="md-ellipsis">
       Pressure Sensor
@@ -967,6 +985,56 @@
 
 
 <h1 id="major-component-selection">Major Component Selection</h1>
+<h2 id="final-major-components">Final Major Components</h2>
+<p>The following table summarizes the major components selected for the final pressure-pad subsystem.</p>
+<table>
+<thead>
+<tr>
+<th><strong>Component</strong></th>
+<th><strong>Selected Part</strong></th>
+<th><strong>Manufacturer</strong></th>
+<th><strong>Purpose</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pressure Sensor</td>
+<td>FSR01CE</td>
+<td>Ohmite</td>
+<td>Detects applied pressure and provides a resistance change based on the applied force.</td>
+</tr>
+<tr>
+<td>Operational Amplifier</td>
+<td>MCP6004-I/P</td>
+<td>Microchip Technology</td>
+<td>Conditions the pressure-sensor signal before it is measured by the microcontroller.</td>
+</tr>
+<tr>
+<td>Microcontroller</td>
+<td>PIC18F57Q43 Curiosity Nano</td>
+<td>Microchip Technology</td>
+<td>Processes the pressure-sensor signal and controls subsystem communication and I/O.</td>
+</tr>
+<tr>
+<td>5 V Voltage Regulator</td>
+<td>MC7805CTG</td>
+<td>onsemi</td>
+<td>Regulates the 9 V input supply to the 5 V rail used by the subsystem electronics.</td>
+</tr>
+<tr>
+<td>DC Barrel Jack</td>
+<td>PJ-202A</td>
+<td>Same Sky</td>
+<td>Provides the physical connection between the external power adapter and PCB.</td>
+</tr>
+<tr>
+<td>AC/DC Wall Adapter</td>
+<td>16-00134</td>
+<td>Tensility</td>
+<td>Supplies 9 V DC power to the subsystem.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="pressure-sensor">Pressure Sensor</h2>
 <p><em>Table 1: Pressure Sensor Selection</em></p>
 <table>
