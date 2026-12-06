@@ -7,7 +7,7 @@ tags:
 
 ## Overview
 
-The following Bill of Materials contains the components required for the pressure-pad subsystem. The subsystem includes the pressure sensor and signal-conditioning circuitry, PIC18F57Q43 Curiosity Nano, debug components, 5 V regulation, DC motor, H-bridge motor driver, and external 9 V power supply. Common resistors, capacitors, the LED, and pushbutton are sourced from the Smraza electronics component kit when available.
+The following Bill of Materials contains the components required for the final pressure-pad subsystem. The subsystem includes the FSR01CE pressure sensor and signal-conditioning circuitry, PIC18F57Q43 Curiosity Nano, MCP6004 operational amplifier, debugging components, 5 V voltage regulation, external 9 V power supply, and subsystem connectors. Common resistors, capacitors, the LED, and pushbutton are sourced from the Smraza electronics component kit when available.
 
 ## Bill of Materials
 
@@ -19,8 +19,6 @@ The following Bill of Materials contains the components required for the pressur
 | Force Sensing Resistor | 1 | $9.60 | $9.60 | Ohmite | FSR01CE | [DigiKey](https://www.digikey.com/en/products/detail/ohmite/FSR01CE/9178296) | [Datasheet](https://www.ohmite.com/assets/docs/res_fsr.pdf) | R1 |
 | Quad Rail-to-Rail Operational Amplifier, 14-PDIP | 1 | $0.60 | $0.60 | Microchip Technology | MCP6004-I/P | [DigiKey](https://www.digikey.com/en/products/detail/microchip-technology/MCP6004-I-P/523060) | [Datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf) | U3 |
 | 5 V Linear Voltage Regulator, TO-220 | 1 | $1.01 | $1.01 | onsemi | MC7805CTG | [DigiKey](https://www.digikey.com/en/products/detail/onsemi/MC7805CTG/919333) | [Datasheet](https://www.onsemi.com/pdf/datasheet/mc7800-d.pdf) | U1 |
-| Quad Half-H Motor Driver, 16-PDIP | 1 | $4.39 | $4.39 | Texas Instruments | SN754410NE | [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/SN754410NE/380180) | [Datasheet](https://www.ti.com/lit/ds/symlink/sn754410.pdf) | U4 |
-| Brushed DC Motor, 3 V–12 V Operating Range | 1 | $11.50 | $11.50 | Mabuchi Motor | RF370CA-15370 | [DigiKey](https://www.digikey.com/en/products/detail/mabuchi-motor/RF370CA-15370/29784566) | [Product Information](https://product.mabuchi-motor.com/detail.html?id=78) | J5 / Motor |
 | 9 V / 2 A, 18 W AC/DC Wall Adapter | 1 | $10.53 | $10.53 | Tensility | 16-00134 | [DigiKey](https://www.digikey.com/en/products/detail/tensility/16-00134/10324425) | [DigiKey Specifications](https://www.digikey.com/en/products/detail/tensility/16-00134/10324425) | External Power Supply |
 | 5.5 mm OD / 2.1 mm ID Through-Hole DC Barrel Jack | 1 | $0.75 | $0.75 | Same Sky | PJ-202A | [DigiKey](https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/PJ-202A/252007) | [Datasheet](https://www.sameskydevices.com/product/resource/pj-202a.pdf) | J1 |
 | 8-Position, 2×4, 2.54 mm Through-Hole Header | 1 | $1.86 | $1.86 | Molex | 0702460801 | [DigiKey](https://www.digikey.com/en/products/detail/molex/0702460801/760165) | [DigiKey Specifications](https://www.digikey.com/en/products/detail/molex/0702460801/760165) | J2 |
@@ -34,5 +32,5 @@ The following Bill of Materials contains the components required for the pressur
 | Standard LED | 1 | $0.05 | $0.05 | Smraza Kit / Generic | LED | N/A - On Hand | N/A | D1 |
 | Momentary Tactile Pushbutton | 1 | $0.10 | $0.10 | Smraza Kit / Generic | Pushbutton | N/A - On Hand | N/A | SW1 |
 
-**Estimated Total Cost: $54.62**
+**Estimated Total Cost: $38.73**
 
