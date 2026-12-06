@@ -12,3 +12,8 @@ This block diagram illustrates the final design of my subsystem and shows how th
 ## Block Diagram 
 
 ![Individual Pressure Pad Block Diagram](Individual-block-diagram.png)
+
+## Block Diagram Files
+
+- [Download Block Diagram Source File](Individual%20Flow%20chart.drawio)
+- [Download Block Diagram PNG](Individual-block-diagram.png)
