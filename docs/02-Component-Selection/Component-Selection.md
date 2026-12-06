@@ -70,7 +70,7 @@ title: Component Selection
 
 ## AC/DC Wall Adapter
 
-*Table 7: AC/DC Wall Adapter Selection*
+*Table 5: AC/DC Wall Adapter Selection*
 
 | **Solution** | **Pros** | **Cons** |
 | --- | --- | --- |
@@ -80,4 +80,4 @@ title: Component Selection
 
 **Choice:** Option 2: Tensility 16-00134
 
-**Rationale:** The Tensility 16-00134 was selected because it provides the required regulated 9 V DC output with a maximum current capability of 2 A, providing sufficient current margin for the DC motor and supporting electronics. Its center-positive 5.5 mm outer-diameter by 2.1 mm inner-diameter barrel connector directly matches the selected PJ-202A DC barrel jack. The straight barrel plug provides a simple and conventional connection to the subsystem. Compared with the other options, the 16-00134 provides the required electrical performance, connector compatibility, active availability, and reasonable cost without providing unnecessary power capacity.
+**Rationale:** The Tensility 16-00134 was selected because it provides the required 9 V DC output and sufficient current for the subsystem. Its 5.5 mm outer diameter and 2.1 mm inner diameter connector directly matches the selected PJ-202A DC barrel jack. The right-angle plug provides a simple and secure connection to the system. Compared with the other options, the 16-00134 provides the required electrical performance, connector compatibility, availability, and reasonable cost without adding unnecessary power capacity.
