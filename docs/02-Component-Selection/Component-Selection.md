@@ -57,7 +57,7 @@ The following table summarizes the major components selected for the final press
 | --- | --- | --- |
 | ![](MC7805CTG.png)<br>**Option 1**<br>MC7805CTG<br>onsemi<br>5 V Linear Voltage Regulator<br>TO-220 Through-Hole<br>[DigiKey Product Page](https://www.digikey.com/en/products/detail/onsemi/MC7805CTG/919333) | * Regulated 5 V output<br>* Through-hole package<br>* High current capability<br>* Simple implementation<br>* Internal protection | * Dissipates excess voltage as heat<br>* Requires input above 5 V<br>* Lower efficiency than switching regulators<br>* May require thermal management |
 | ![](UA7805CKCS.png)<br>**Option 2**<br>UA7805CKCS<br>Texas Instruments<br>5 V Linear Voltage Regulator<br>TO-220 Through-Hole<br>[DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/UA7805CKCS/521612) | * Regulated 5 V output<br>* High current capability<br>* Thermal protection<br>* Current limiting<br>* Through-hole package | * Dissipates excess voltage as heat<br>* Requires input above 5 V<br>* More current capacity than required<br>* Lower efficiency than switching regulators |
-| ![](NOPB.png)<br>**Option 3**<br>LM2931T-5.0/NOPB<br>Texas Instruments<br>5 V Low-Dropout Linear Regulator<br>TO-220 Through-Hole<br>[DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/LM2931T-5-0-NOPB/28104) | * Regulated 5 V output<br>* Low-dropout design<br>* Through-hole package<br>* Can operate with lower input voltage | * Lower maximum output current<br>* Less current margin<br>* Still dissipates heat<br>* Current capability must be considered |
+| ![](docs/02-Component-Selection/LM2931T-5.0/NOPB.png)<br>**Option 3**<br>LM2931T-5.0/NOPB<br>Texas Instruments<br>5 V Low-Dropout Linear Regulator<br>TO-220 Through-Hole<br>[DigiKey Product Page](https://www.digikey.com/en/products/detail/texas-instruments/LM2931T-5-0-NOPB/28104) | * Regulated 5 V output<br>* Low-dropout design<br>* Through-hole package<br>* Can operate with lower input voltage | * Lower maximum output current<br>* Less current margin<br>* Still dissipates heat<br>* Current capability must be considered |
 
 **Choice:** Option 1: MC7805CTG
 
@@ -94,3 +94,17 @@ The following table summarizes the major components selected for the final press
 **Choice:** Option 2: Tensility 16-00134
 
 **Rationale:** The Tensility 16-00134 was selected because it provides the required 9 V DC output and sufficient current for the subsystem. Its 5.5 mm outer diameter and 2.1 mm inner diameter connector directly matches the selected PJ-202A DC barrel jack. The straight barrel plug provides a simple and secure connection to the system. Compared with the other options, the 16-00134 provides the required electrical performance, connector compatibility, availability, and reasonable cost without adding unnecessary power capacity.
+
+## Custom Pinout
+
+## MCC Configuration / Pinout
+
+The PIC18F57Q43 Curiosity Nano was configured using MPLAB Code Configurator (MCC). The table below summarizes the microcontroller pins and peripherals used in the final subsystem configuration.
+
+| **PIC Pin** | **MCC Module** | **Function** | **Direction** | **Purpose** |
+| --- | --- | --- | --- | --- |
+| RF0 | UART3 | TX3 | Output | UART communication output |
+| RC6 | UART1 | TX1 | Output | UART communication output |
+| RB1 | ADCC | ANx | Input | Reads the analog pressure-sensor signal |
+| RA1 | Pins | GPIO | Input | Reads the push-button input |
+| RA0 | Pins | GPIO | Output | Controls the subsystem LED |
