@@ -4,6 +4,19 @@ title: Component Selection
 
 # Major Component Selection
 
+## Final Major Components
+
+The following table summarizes the major components selected for the final pressure-pad subsystem.
+
+| **Component** | **Selected Part** | **Manufacturer** | **Purpose** |
+| --- | --- | --- | --- |
+| Pressure Sensor | FSR01CE | Ohmite | Detects applied pressure and provides a resistance change based on the applied force. |
+| Operational Amplifier | MCP6004-I/P | Microchip Technology | Conditions the pressure-sensor signal before it is measured by the microcontroller. |
+| Microcontroller | PIC18F57Q43 Curiosity Nano | Microchip Technology | Processes the pressure-sensor signal and controls subsystem communication and I/O. |
+| 5 V Voltage Regulator | MC7805CTG | onsemi | Regulates the 9 V input supply to the 5 V rail used by the subsystem electronics. |
+| DC Barrel Jack | PJ-202A | Same Sky | Provides the physical connection between the external power adapter and PCB. |
+| AC/DC Wall Adapter | 16-00134 | Tensility | Supplies 9 V DC power to the subsystem. |
+
 ## Pressure Sensor
 
 *Table 1: Pressure Sensor Selection*
